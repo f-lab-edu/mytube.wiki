@@ -1,1 +1,6 @@
-Welcome to the video-hosting-service wiki!
+### 서비스 설명
+일상 생활에 지친 사람들(회사원)들이 SNS를 통해 힐링할 공간이 필요하다.
+
+### 기술 문제 해결 내용
+- 
+- 
